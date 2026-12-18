@@ -42,3 +42,20 @@ The plan, then what actually happened, step by step. Updated as each step finish
 - 10 weighted dimensions, dealbreakers, surplus tie-break, reasons and a concern per breed (see `docs/adr/0002-deterministic-scoring.md`).
 - First reachability run over every answer combination: 5 of 28 breeds could never rank first. Added a priority question with three traits and merged home + yard (still 10 questions). Second run: 2 still unreachable (Cavalier, Bernese); adjusted one rating each to match standard breed descriptions. Third run: all 28 reachable.
 - 15 Vitest tests pass; 124,416 answer combinations checked in about 4 s.
+
+### Step 5: Website (done)
+- Data layer with Strapi first and the committed snapshot as fallback (ADR 0001).
+- Pages: home, quiz, results, directory, breed pages, compare, about, 404. SEO: metadata, canonicals, OG image per breed, JSON-LD, sitemap, robots.
+- Design: eucalyptus and paper palette with one wattle-yellow accent; Bricolage Grotesque and Atkinson Hyperlegible, self-hosted.
+- Snags: Next.js resolved Strapi's React 18 types (fixed with a pnpm packageExtensions peer); the OG image renderer needs one text node per div.
+- `next build`: 69 pages prerendered, about 111 kB first-load JS.
+
+### Step 6: Tests (done)
+- Playwright on desktop and mobile, plus axe WCAG 2.2 A/AA on 9 pages. The filter test found checkboxes that lagged behind the URL; fixed with local state.
+- Local run: 39 passed, 1 skipped (desktop-only keyboard test), 0 axe violations. Same suite green in CI on PR #7.
+
+### Git and CI
+- GitHub repo created by Van; pushes needed the Claude GitHub App to be granted the new repo.
+- 7 PRs merged into main, each after green CI. First CI run on main failed because vitest exits 1 with no test files; fixed with `--passWithNoTests` and merged forward (no history rewrite; a force-push was blocked).
+- Vercel connector lacked team scope at first; consent link sent.
+
