@@ -4,6 +4,8 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+packageExtensionsChecksum: sha256-4uKhLZrIU/KFkSdf8LJ0b+zgR17cL0bY5hQ+tTg0KfE=
+
 importers:
 
   .: {}
@@ -53,18 +55,27 @@ importers:
 
   apps/web:
     dependencies:
+      '@fontsource-variable/bricolage-grotesque':
+        specifier: ^5.3.2
+        version: 5.3.2
+      '@fontsource/atkinson-hyperlegible':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@kc/scoring':
         specifier: workspace:*
         version: link:../../packages/scoring
       next:
         specifier: 15.5.31
-        version: 15.5.31(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+        version: 15.5.31(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       react:
         specifier: 19.1.0
         version: 19.1.0
       react-dom:
         specifier: 19.1.0
         version: 19.1.0(react@19.1.0)
+      server-only:
+        specifier: ^0.0.1
+        version: 0.0.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: ^3
@@ -844,6 +855,12 @@ packages:
 
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
+
+  '@fontsource-variable/bricolage-grotesque@5.3.2':
+    resolution: {integrity: sha512-Q4zdPkiFwxUc4xSvYU5fUrmBErcyiB/Il1ovE91Esz5GG/IzVHRK5GJsYmc/TINqlWnoM8UVqJkpjP7x2awYIQ==}
+
+  '@fontsource/atkinson-hyperlegible@5.3.1':
+    resolution: {integrity: sha512-esxZKkqE3WrZbMCaOnuFD4wJQZAfB53M2q9KRgAKrE1lQl6ZOyLwfK7sl6Jw/ZWwRnCOF65SY4NksVCAhRXA9Q==}
 
   '@formatjs/ecma402-abstract@1.18.2':
     resolution: {integrity: sha512-+QoPW4csYALsQIl8GbN14igZzDbuwzcpWrku9nyMXlaqAlwRBgl5V+p0vWMGFqHOw37czNXaP/lEk4wbLgcmtA==}
@@ -6206,6 +6223,8 @@ packages:
     peerDependencies:
       '@opentelemetry/api': ^1.1.0
       '@playwright/test': ^1.51.1
+      '@types/react': '*'
+      '@types/react-dom': '*'
       babel-plugin-react-compiler: '*'
       react: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
       react-dom: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
@@ -7144,6 +7163,9 @@ packages:
   serialize-error@8.1.0:
     resolution: {integrity: sha512-3NnuWfM6vBYoy5gZFvHiYsVbafvI9vZv/+jlIigFn4oP4zjNPK3LhcY0xSCgeb1a5L8jO71Mit9LlNoi2UfDDQ==}
     engines: {node: '>=10'}
+
+  server-only@0.0.1:
+    resolution: {integrity: sha512-qepMx2JxAa5jjfzxG79yPPq+8BuFToHd1hm7kI+Z4zAq1ftQiP7HcxMhDDItrbtwVeLg/cY2JnKnrcFkmiswNA==}
 
   set-function-length@1.2.2:
     resolution: {integrity: sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg==}
@@ -8790,6 +8812,10 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
 
   '@floating-ui/utils@0.2.13': {}
+
+  '@fontsource-variable/bricolage-grotesque@5.3.2': {}
+
+  '@fontsource/atkinson-hyperlegible@5.3.1': {}
 
   '@formatjs/ecma402-abstract@1.18.2':
     dependencies:
@@ -15097,10 +15123,12 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next@15.5.31(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(react-dom@19.1.0(react@19.1.0))(react@19.1.0):
+  next@15.5.31(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.1.0(react@19.1.0))(react@19.1.0):
     dependencies:
       '@next/env': 15.5.31
       '@swc/helpers': 0.5.15
+      '@types/react': 19.3.4
+      '@types/react-dom': 19.3.0(@types/react@19.3.4)
       caniuse-lite: 1.0.30001835
       postcss: 8.4.31
       react: 19.1.0
@@ -16152,6 +16180,8 @@ snapshots:
   serialize-error@8.1.0:
     dependencies:
       type-fest: 0.20.2
+
+  server-only@0.0.1: {}
 
   set-function-length@1.2.2:
     dependencies:

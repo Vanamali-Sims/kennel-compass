@@ -9,3 +9,12 @@ onlyBuiltDependencies:
   - esbuild
   - sharp
   - unrs-resolver
+
+# Next.js imports React types but doesn't declare them, so pnpm resolved them from the hoisted
+# store, where Strapi's admin puts @types/react 18. Declaring the peer makes Next use the web
+# app's React 19 types.
+packageExtensions:
+  next:
+    peerDependencies:
+      '@types/react': '*'
+      '@types/react-dom': '*'
