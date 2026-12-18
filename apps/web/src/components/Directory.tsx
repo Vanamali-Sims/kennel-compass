@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useEffect, useMemo, useState, useTransition } from 'react';
-import { applyFilters, filtersToQuery, parseFilters, type Filters } from '@/lib/filters';
+import { EMPTY_FILTERS, applyFilters, filtersToQuery, parseFilters, type Filters } from '@/lib/filters';
 import { SIZE_LABELS } from '@/lib/traits';
 import type { Breed } from '@/lib/types';
 import { BreedList } from './BreedList';
@@ -15,15 +15,17 @@ export function Directory({ breeds }: { breeds: Breed[] }) {
   const pathname = usePathname();
   const [, startTransition] = useTransition();
 
-  const filters = useMemo(() => parseFilters(new URLSearchParams(params.toString())), [params]);
+  const fromUrl = useMemo(() => parseFilters(new URLSearchParams(params.toString())), [params]);
+  // Filters update instantly in local state; the URL follows. Back/forward and shared links resync it.
+  const [filters, setFilters] = useState<Filters>(fromUrl);
+  useEffect(() => setFilters(fromUrl), [fromUrl]);
   const shown = useMemo(() => applyFilters(breeds, filters), [breeds, filters]);
-  // Local copy so typing stays smooth while the URL catches up; resyncs when filters are cleared.
-  const [query, setQuery] = useState(filters.q);
-  useEffect(() => setQuery(filters.q), [filters.q]);
   const letters = useMemo(() => new Set(breeds.map((b) => b.name[0]!.toUpperCase())), [breeds]);
 
   function update(patch: Partial<Filters>) {
-    const q = filtersToQuery({ ...filters, ...patch });
+    const next = { ...filters, ...patch };
+    setFilters(next);
+    const q = filtersToQuery(next);
     startTransition(() => router.replace(q ? `${pathname}?${q}` : pathname, { scroll: false }));
   }
 
@@ -42,11 +44,8 @@ export function Directory({ breeds }: { breeds: Breed[] }) {
             type="search"
             autoComplete="off"
             spellCheck={false}
-            value={query}
-            onChange={(e) => {
-              setQuery(e.target.value);
-              update({ q: e.target.value });
-            }}
+            value={filters.q}
+            onChange={(e) => update({ q: e.target.value })}
             placeholder="e.g. Kelpie or Germany…"
             className="mt-1 w-full max-w-md rounded-lg border-2 border-line bg-white px-3 py-2"
           />
@@ -167,7 +166,7 @@ export function Directory({ breeds }: { breeds: Breed[] }) {
           {shown.length === breeds.length ? `All ${breeds.length} breeds` : `${shown.length} of ${breeds.length} breeds match`}
         </p>
         {active && (
-          <button type="button" onClick={() => router.replace(pathname, { scroll: false })} className="font-bold text-gum underline">
+          <button type="button" onClick={() => update(EMPTY_FILTERS)} className="font-bold text-gum underline">
             Clear filters
           </button>
         )}
