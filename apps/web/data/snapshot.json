@@ -1,0 +1,2387 @@
+{
+  "siteSettings": {
+    "siteName": "Kennel Compass",
+    "tagline": "Find a dog breed that fits your life.",
+    "disclaimer": "General information only, not veterinary or behavioural advice. Every dog is an individual; talk to a vet, breeder or rescue before you decide.",
+    "ratingsNote": "Trait ratings (1 to 5) are our own editorial judgement, based on breed descriptions from open sources. They are not breed-club ratings."
+  },
+  "quizQuestions": [
+    {
+      "key": "home",
+      "prompt": "Where would the dog live?",
+      "helpText": null,
+      "order": 1,
+      "options": [
+        {
+          "label": "Apartment or unit, no yard",
+          "value": "apartment",
+          "helpText": null
+        },
+        {
+          "label": "Townhouse or unit with a courtyard",
+          "value": "courtyard",
+          "helpText": null
+        },
+        {
+          "label": "House with a small yard",
+          "value": "smallYard",
+          "helpText": null
+        },
+        {
+          "label": "House with a big, fenced yard",
+          "value": "bigYard",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "activity",
+      "prompt": "How much exercise can you give a dog each day?",
+      "helpText": "Walks, runs and active play all count.",
+      "order": 2,
+      "options": [
+        {
+          "label": "Under 30 minutes",
+          "value": "under30",
+          "helpText": null
+        },
+        {
+          "label": "30 to 60 minutes",
+          "value": "from30to60",
+          "helpText": null
+        },
+        {
+          "label": "1 to 2 hours",
+          "value": "from60to120",
+          "helpText": null
+        },
+        {
+          "label": "More than 2 hours",
+          "value": "over120",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "experience",
+      "prompt": "How much experience do you have with dogs?",
+      "helpText": null,
+      "order": 3,
+      "options": [
+        {
+          "label": "This would be my first dog",
+          "value": "firstDog",
+          "helpText": null
+        },
+        {
+          "label": "I've had a dog before",
+          "value": "some",
+          "helpText": null
+        },
+        {
+          "label": "I've trained several dogs",
+          "value": "experienced",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "allergies",
+      "prompt": "Does anyone at home have dog allergies?",
+      "helpText": "No breed is allergy-free, but low-shedding coats can help.",
+      "order": 4,
+      "options": [
+        {
+          "label": "No",
+          "value": "no",
+          "helpText": null
+        },
+        {
+          "label": "Yes",
+          "value": "yes",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "kids",
+      "prompt": "Are there children at home?",
+      "helpText": null,
+      "order": 5,
+      "options": [
+        {
+          "label": "No children",
+          "value": "none",
+          "helpText": null
+        },
+        {
+          "label": "Children aged 6 and over",
+          "value": "older",
+          "helpText": null
+        },
+        {
+          "label": "Children under 6",
+          "value": "young",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "otherPets",
+      "prompt": "Any other pets?",
+      "helpText": null,
+      "order": 6,
+      "options": [
+        {
+          "label": "No other pets",
+          "value": "none",
+          "helpText": null
+        },
+        {
+          "label": "Another dog",
+          "value": "dogs",
+          "helpText": null
+        },
+        {
+          "label": "A cat",
+          "value": "cats",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "grooming",
+      "prompt": "How much grooming are you happy to do?",
+      "helpText": null,
+      "order": 7,
+      "options": [
+        {
+          "label": "As little as possible",
+          "value": "minimal",
+          "helpText": null
+        },
+        {
+          "label": "A good brush once a week",
+          "value": "weekly",
+          "helpText": null
+        },
+        {
+          "label": "Daily brushing and regular clips are fine",
+          "value": "daily",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "prompt": "What size dog would you like?",
+      "helpText": null,
+      "order": 8,
+      "options": [
+        {
+          "label": "Small",
+          "value": "small",
+          "helpText": null
+        },
+        {
+          "label": "Medium",
+          "value": "medium",
+          "helpText": null
+        },
+        {
+          "label": "Large",
+          "value": "large",
+          "helpText": null
+        },
+        {
+          "label": "I don't mind",
+          "value": "any",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "alone",
+      "prompt": "On a typical weekday, how long would the dog be home alone?",
+      "helpText": null,
+      "order": 9,
+      "options": [
+        {
+          "label": "Under 4 hours",
+          "value": "under4",
+          "helpText": null
+        },
+        {
+          "label": "4 to 8 hours",
+          "value": "from4to8",
+          "helpText": null
+        },
+        {
+          "label": "More than 8 hours",
+          "value": "over8",
+          "helpText": null
+        }
+      ]
+    },
+    {
+      "key": "priority",
+      "prompt": "What would you most like from your dog?",
+      "helpText": null,
+      "order": 10,
+      "options": [
+        {
+          "label": "A training partner for sports, tricks and long outings",
+          "value": "trainingPartner",
+          "helpText": null
+        },
+        {
+          "label": "A watchful dog that lets me know when someone is around",
+          "value": "guardian",
+          "helpText": null
+        },
+        {
+          "label": "A calm, quiet housemate",
+          "value": "quiet",
+          "helpText": null
+        },
+        {
+          "label": "No strong preference",
+          "value": "noPreference",
+          "helpText": null
+        }
+      ]
+    }
+  ],
+  "breeds": [
+    {
+      "name": "Australian Cattle Dog",
+      "slug": "australian-cattle-dog",
+      "summary": "Tough, alert and fiercely loyal. Bred to move cattle across long distances, so it has stamina to spare.",
+      "origin": "Australia",
+      "size": "medium",
+      "weightKgMin": 15,
+      "weightKgMax": 30,
+      "heightCmMin": 43,
+      "heightCmMax": 51,
+      "lifespanMin": 14,
+      "lifespanMax": 14,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 4,
+        "grooming": 1,
+        "kidFriendly": 3,
+        "apartment": 1,
+        "beginnerFriendly": 2,
+        "aloneTolerance": 3,
+        "otherPets": 2,
+        "trainability": 4,
+        "watchdog": 4,
+        "quietness": 3
+      },
+      "careNotes": "Needs a lot of exercise and a job: running, herding, or structured training. The short double coat needs only a weekly brush.",
+      "watchOut": "Strong herding instinct can show up as nipping at heels, especially with young children.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/ACD-blue-spud.jpg",
+        "width": 800,
+        "height": 640,
+        "alt": "A Australian Cattle Dog",
+        "author": "Zingpix",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ACD-blue-spud.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Australian_Cattle_Dog",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Australian Cattle Dog need?",
+          "answer": "We rate its energy as very high (5 out of 5). Needs a lot of exercise and a job: running, herding, or structured training.",
+          "order": 0
+        },
+        {
+          "question": "Is a Australian Cattle Dog good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Australian Cattle Dog shed a lot?",
+          "answer": "We rate its shedding 4 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "australian-kelpie",
+        "australian-shepherd",
+        "border-collie"
+      ]
+    },
+    {
+      "name": "Australian Kelpie",
+      "slug": "australian-kelpie",
+      "summary": "Lean, agile and endlessly keen. A working sheepdog that is happiest when it has somewhere to run and something to do.",
+      "origin": "Australia",
+      "size": "medium",
+      "weightKgMin": 13,
+      "weightKgMax": 19,
+      "heightCmMin": 39,
+      "heightCmMax": 51,
+      "lifespanMin": 12,
+      "lifespanMax": 12,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 3,
+        "apartment": 1,
+        "beginnerFriendly": 2,
+        "aloneTolerance": 3,
+        "otherPets": 3,
+        "trainability": 4,
+        "watchdog": 3,
+        "quietness": 3
+      },
+      "careNotes": "Two hours of exercise plus mental work daily. Low-maintenance coat: brush weekly.",
+      "watchOut": "Very high drive; a bored Kelpie can be destructive or escape-prone.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bashyr.jpg",
+        "width": 800,
+        "height": 600,
+        "alt": "A Australian Kelpie",
+        "author": "D.N. Geerlings",
+        "licence": "CC BY-SA 2.5 nl",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/nl/deed.en",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bashyr.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Australian_Kelpie",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Australian Kelpie need?",
+          "answer": "We rate its energy as very high (5 out of 5). Two hours of exercise plus mental work daily.",
+          "order": 0
+        },
+        {
+          "question": "Is a Australian Kelpie good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Australian Kelpie shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "australian-cattle-dog",
+        "border-collie",
+        "australian-shepherd"
+      ]
+    },
+    {
+      "name": "Australian Shepherd",
+      "slug": "australian-shepherd",
+      "summary": "Smart, energetic and devoted. Despite the name, it was developed in the United States as a ranch dog.",
+      "origin": "United States",
+      "size": "large",
+      "weightKgMin": 16,
+      "weightKgMax": 32,
+      "heightCmMin": 46,
+      "heightCmMax": 58,
+      "lifespanMin": 13.7,
+      "lifespanMax": 13.7,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 4,
+        "grooming": 3,
+        "kidFriendly": 4,
+        "apartment": 1,
+        "beginnerFriendly": 2,
+        "aloneTolerance": 2,
+        "otherPets": 3,
+        "trainability": 5,
+        "watchdog": 4,
+        "quietness": 3
+      },
+      "careNotes": "Two hours of activity a day with mental work. Brush weekly, more during moults.",
+      "watchOut": "Needs a job; under-exercised Aussies get anxious and destructive.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Aussi.jpg",
+        "width": 800,
+        "height": 1098,
+        "alt": "A Australian Shepherd",
+        "author": "Christoph Aeschlimann",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Aussi.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Australian_Shepherd",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Australian Shepherd need?",
+          "answer": "We rate its energy as very high (5 out of 5). Two hours of activity a day with mental work.",
+          "order": 0
+        },
+        {
+          "question": "Is a Australian Shepherd good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Australian Shepherd shed a lot?",
+          "answer": "We rate its shedding 4 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "german-shepherd",
+        "border-collie",
+        "australian-cattle-dog"
+      ]
+    },
+    {
+      "name": "Beagle",
+      "slug": "beagle",
+      "summary": "Merry, curious and sociable. A scent hound with a big nose, a big voice and a soft spot for children.",
+      "origin": "England",
+      "size": "small",
+      "weightKgMin": 9.1,
+      "weightKgMax": 11.3,
+      "heightCmMin": 33,
+      "heightCmMax": 41,
+      "lifespanMin": 12.5,
+      "lifespanMax": 12.5,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 4,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 5,
+        "apartment": 2,
+        "beginnerFriendly": 3,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 2,
+        "watchdog": 2,
+        "quietness": 1
+      },
+      "careNotes": "An hour of walking a day, ideally with time to sniff. Brush weekly. Keep food well out of reach.",
+      "watchOut": "Follows its nose and ignores recall; it can also be noisy when bored.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/MiloSmet.JPG/800px-MiloSmet.JPG",
+        "width": 800,
+        "height": 532,
+        "alt": "A Beagle",
+        "author": "Jonatan De Geest",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:MiloSmet.JPG"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Beagle",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Beagle need?",
+          "answer": "We rate its energy as high (4 out of 5). An hour of walking a day, ideally with time to sniff.",
+          "order": 0
+        },
+        {
+          "question": "Is a Beagle good for apartment living?",
+          "answer": "We rate it 2 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Beagle shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "boxer",
+        "dachshund",
+        "jack-russell-terrier"
+      ]
+    },
+    {
+      "name": "Bernese Mountain Dog",
+      "slug": "bernese-mountain-dog",
+      "summary": "Big, gentle and good-natured. A farm dog from the Swiss Alps that loves its family and is patient with children.",
+      "origin": "Switzerland",
+      "size": "giant",
+      "weightKgMin": 34,
+      "weightKgMax": 55,
+      "heightCmMin": 58,
+      "heightCmMax": 70,
+      "lifespanMin": 10.1,
+      "lifespanMax": 10.1,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 5,
+        "grooming": 3,
+        "kidFriendly": 5,
+        "apartment": 1,
+        "beginnerFriendly": 3,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 4,
+        "watchdog": 3,
+        "quietness": 4
+      },
+      "careNotes": "About an hour of moderate exercise a day. Brush several times a week. Keep it cool in summer.",
+      "watchOut": "A short lifespan for a dog and a high risk of cancer and joint problems.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bouviers_Bernois_Ganjo.jpg",
+        "width": 800,
+        "height": 753,
+        "alt": "A Bernese Mountain Dog",
+        "author": "Ganjo",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bouviers_Bernois_Ganjo.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bernese_Mountain_Dog",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Bernese Mountain Dog need?",
+          "answer": "We rate its energy as moderate (3 out of 5). About an hour of moderate exercise a day.",
+          "order": 0
+        },
+        {
+          "question": "Is a Bernese Mountain Dog good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Bernese Mountain Dog shed a lot?",
+          "answer": "We rate its shedding 5 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "labrador-retriever",
+        "golden-retriever",
+        "australian-shepherd"
+      ]
+    },
+    {
+      "name": "Bichon Frise",
+      "slug": "bichon-frise",
+      "summary": "Cheerful, playful and fluffy. A small companion with a low-shedding coat that gets on with everyone.",
+      "origin": "Canary Islands, developed in Belgium and France",
+      "size": "toy",
+      "weightKgMin": 5,
+      "weightKgMax": 5,
+      "heightCmMin": 23,
+      "heightCmMax": 30,
+      "lifespanMin": 12.5,
+      "lifespanMax": 12.5,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 1,
+        "grooming": 5,
+        "kidFriendly": 4,
+        "apartment": 5,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 5,
+        "trainability": 4,
+        "watchdog": 2,
+        "quietness": 3
+      },
+      "careNotes": "Daily walks and play. Brush every few days and book a professional groom every 4 to 6 weeks.",
+      "watchOut": "Coat mats quickly without regular grooming, and house-training can take patience.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Bichon_Fris%C3%A9_sitting.jpg/800px-Bichon_Fris%C3%A9_sitting.jpg",
+        "width": 800,
+        "height": 1067,
+        "alt": "A Bichon Frise",
+        "author": "Julia",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_sitting.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bichon_Fris%C3%A9",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, height"
+        },
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q37600",
+          "licence": "CC0 1.0",
+          "covers": "weight"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Bichon Frise need?",
+          "answer": "We rate its energy as moderate (3 out of 5). Daily walks and play.",
+          "order": 0
+        },
+        {
+          "question": "Is a Bichon Frise good for apartment living?",
+          "answer": "We rate it 5 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Bichon Frise shed a lot?",
+          "answer": "We rate its shedding 1 out of 5. It sheds very little, which some people with allergies find easier. No dog is truly allergy-free.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "maltese",
+        "miniature-poodle",
+        "shih-tzu"
+      ]
+    },
+    {
+      "name": "Border Collie",
+      "slug": "border-collie",
+      "summary": "The workaholic of the dog world: brilliant, fast and tireless. Best with an active owner who wants a training partner.",
+      "origin": "Anglo-Scottish border, United Kingdom",
+      "size": "medium",
+      "weightKgMin": 12,
+      "weightKgMax": 25,
+      "heightCmMin": 46,
+      "heightCmMax": 60,
+      "lifespanMin": 13.1,
+      "lifespanMax": 13.1,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 4,
+        "grooming": 3,
+        "kidFriendly": 3,
+        "apartment": 1,
+        "beginnerFriendly": 2,
+        "aloneTolerance": 2,
+        "otherPets": 3,
+        "trainability": 5,
+        "watchdog": 2,
+        "quietness": 3
+      },
+      "careNotes": "Two hours of activity a day, with real mental work such as agility, herding or trick training. Brush weekly.",
+      "watchOut": "Without enough work it invents its own, which can mean herding kids, cars or other pets.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Argentine_border_collie.jpg/800px-Argentine_border_collie.jpg",
+        "width": 800,
+        "height": 600,
+        "alt": "A Border Collie",
+        "author": "Horacio Cambeiro",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Argentine_border_collie.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Border_Collie",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Border Collie need?",
+          "answer": "We rate its energy as very high (5 out of 5). Two hours of activity a day, with real mental work such as agility, herding or trick training.",
+          "order": 0
+        },
+        {
+          "question": "Is a Border Collie good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Border Collie shed a lot?",
+          "answer": "We rate its shedding 4 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "australian-shepherd",
+        "australian-kelpie",
+        "australian-cattle-dog"
+      ]
+    },
+    {
+      "name": "Boxer",
+      "slug": "boxer",
+      "summary": "Bouncy, clownish and loyal. Strong and playful, with a big soft spot for children.",
+      "origin": "Germany",
+      "size": "large",
+      "weightKgMin": 25,
+      "weightKgMax": 32,
+      "heightCmMin": 53,
+      "heightCmMax": 64,
+      "lifespanMin": 11.3,
+      "lifespanMax": 11.3,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 4,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 5,
+        "apartment": 2,
+        "beginnerFriendly": 3,
+        "aloneTolerance": 2,
+        "otherPets": 3,
+        "trainability": 3,
+        "watchdog": 4,
+        "quietness": 3
+      },
+      "careNotes": "An hour or more of exercise and play daily. Short coat needs a weekly brush. Avoid strenuous exercise in heat.",
+      "watchOut": "Boisterous and strong; jumping up can knock over small children.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Boxer_female_brown.jpg",
+        "width": 800,
+        "height": 653,
+        "alt": "A Boxer",
+        "author": "Flickr user boxercab",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Boxer_female_brown.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Boxer_(dog_breed)",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Boxer need?",
+          "answer": "We rate its energy as high (4 out of 5). An hour or more of exercise and play daily.",
+          "order": 0
+        },
+        {
+          "question": "Is a Boxer good for apartment living?",
+          "answer": "We rate it 2 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Boxer shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "great-dane",
+        "staffordshire-bull-terrier",
+        "australian-kelpie"
+      ]
+    },
+    {
+      "name": "Cavalier King Charles Spaniel",
+      "slug": "cavalier-king-charles-spaniel",
+      "summary": "Soft-natured, affectionate and adaptable. Gets on with almost everyone, including children, cats and other dogs.",
+      "origin": "United Kingdom",
+      "size": "small",
+      "weightKgMin": 5.4,
+      "weightKgMax": 8,
+      "heightCmMin": 31.5,
+      "heightCmMax": 31.5,
+      "lifespanMin": 11.8,
+      "lifespanMax": 11.8,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 3,
+        "grooming": 3,
+        "kidFriendly": 5,
+        "apartment": 5,
+        "beginnerFriendly": 5,
+        "aloneTolerance": 1,
+        "otherPets": 5,
+        "trainability": 3,
+        "watchdog": 1,
+        "quietness": 4
+      },
+      "careNotes": "About an hour of exercise a day; many enjoy longer walks. Brush the silky coat a few times a week and keep the ears clean.",
+      "watchOut": "Prone to inherited heart disease, and it really dislikes being left alone.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/CavalierKgChas2_wb.jpg",
+        "width": 800,
+        "height": 717,
+        "alt": "A Cavalier King Charles Spaniel",
+        "author": "en:user:Elf, Ellen Levy Finch",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:CavalierKgChas2_wb.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight"
+        },
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q38072",
+          "licence": "CC0 1.0",
+          "covers": "height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Cavalier King Charles Spaniel need?",
+          "answer": "We rate its energy as moderate (3 out of 5). About an hour of exercise a day; many enjoy longer walks.",
+          "order": 0
+        },
+        {
+          "question": "Is a Cavalier King Charles Spaniel good for apartment living?",
+          "answer": "We rate it 5 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Cavalier King Charles Spaniel shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "pug",
+        "english-cocker-spaniel",
+        "french-bulldog"
+      ]
+    },
+    {
+      "name": "Dachshund",
+      "slug": "dachshund",
+      "summary": "Bold, stubborn and full of personality, in a long, low body. Bred to hunt badgers, and it still thinks it is big.",
+      "origin": "Germany",
+      "size": "small",
+      "weightKgMin": 7.3,
+      "weightKgMax": 14.5,
+      "heightCmMin": 20,
+      "heightCmMax": 23,
+      "lifespanMin": 13.2,
+      "lifespanMax": 13.2,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 2,
+        "grooming": 1,
+        "kidFriendly": 3,
+        "apartment": 4,
+        "beginnerFriendly": 3,
+        "aloneTolerance": 3,
+        "otherPets": 2,
+        "trainability": 2,
+        "watchdog": 4,
+        "quietness": 1
+      },
+      "careNotes": "Moderate daily walks. Use ramps and avoid jumping off furniture to protect the back. The smooth coat needs little care.",
+      "watchOut": "Long back makes spinal disc problems common; keep it lean and limit stairs and jumping.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/MiniDachshund1_wb.jpg",
+        "width": 800,
+        "height": 538,
+        "alt": "A Dachshund",
+        "author": "Ellen Levy Finch (Elf)",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:MiniDachshund1_wb.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dachshund",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Dachshund need?",
+          "answer": "We rate its energy as moderate (3 out of 5). Moderate daily walks.",
+          "order": 0
+        },
+        {
+          "question": "Is a Dachshund good for apartment living?",
+          "answer": "We rate it 4 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Dachshund shed a lot?",
+          "answer": "We rate its shedding 2 out of 5. It sheds lightly; expect some hair around the house.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "jack-russell-terrier",
+        "beagle",
+        "miniature-schnauzer"
+      ]
+    },
+    {
+      "name": "English Cocker Spaniel",
+      "slug": "english-cocker-spaniel",
+      "summary": "Merry, affectionate and busy. A gundog that is happy on a long walk and just as happy on the couch afterwards.",
+      "origin": "England",
+      "size": "small",
+      "weightKgMin": 13,
+      "weightKgMax": 14.5,
+      "heightCmMin": 38,
+      "heightCmMax": 41,
+      "lifespanMin": 13.3,
+      "lifespanMax": 13.3,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 4,
+        "shedding": 3,
+        "grooming": 4,
+        "kidFriendly": 4,
+        "apartment": 3,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 4,
+        "watchdog": 2,
+        "quietness": 3
+      },
+      "careNotes": "About an hour of exercise a day. Brush several times a week, trim the coat every couple of months and check the ears often.",
+      "watchOut": "Long ears are prone to infection, and the coat needs regular grooming.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/%22Bill%22_-_Cocker_spaniel_anglais_1.jpg/800px-%22Bill%22_-_Cocker_spaniel_anglais_1.jpg",
+        "width": 800,
+        "height": 1200,
+        "alt": "A English Cocker Spaniel",
+        "author": "Jean-Pol GRANDMONT",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Bill%22_-_Cocker_spaniel_anglais_1.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/English_Cocker_Spaniel",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin"
+        },
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q38533",
+          "licence": "CC0 1.0",
+          "covers": "weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a English Cocker Spaniel need?",
+          "answer": "We rate its energy as high (4 out of 5). About an hour of exercise a day.",
+          "order": 0
+        },
+        {
+          "question": "Is a English Cocker Spaniel good for apartment living?",
+          "answer": "We rate it 3 out of 5 for apartments. It can manage with enough daily exercise, but a yard helps.",
+          "order": 1
+        },
+        {
+          "question": "Does a English Cocker Spaniel shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "miniature-poodle",
+        "bichon-frise",
+        "cavalier-king-charles-spaniel"
+      ]
+    },
+    {
+      "name": "French Bulldog",
+      "slug": "french-bulldog",
+      "summary": "Compact, affectionate and comical. Happy with short walks and a sofa, which makes it popular for apartment living.",
+      "origin": "France",
+      "size": "small",
+      "weightKgMin": 8,
+      "weightKgMax": 14,
+      "heightCmMin": 24,
+      "heightCmMax": 35,
+      "lifespanMin": 9.8,
+      "lifespanMax": 9.8,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 2,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 4,
+        "apartment": 5,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 3,
+        "otherPets": 4,
+        "trainability": 3,
+        "watchdog": 2,
+        "quietness": 4
+      },
+      "careNotes": "Short walks in the cool part of the day. Keep the facial folds clean and dry. Avoid hard exercise in heat.",
+      "watchOut": "Flat face means breathing problems and heat sensitivity; vet costs can be high.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D1%83%D0%BB%D1%8C%D0%B4%D0%BE%D0%B3%D0%B8_2013-09-02_11-36.JPG/800px-%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D1%83%D0%BB%D1%8C%D0%B4%D0%BE%D0%B3%D0%B8_2013-09-02_11-36.JPG",
+        "width": 800,
+        "height": 533,
+        "alt": "A French Bulldog",
+        "author": "User:Frosya a",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D1%83%D0%BB%D1%8C%D0%B4%D0%BE%D0%B3%D0%B8_2013-09-02_11-36.JPG"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/French_Bulldog",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a French Bulldog need?",
+          "answer": "We rate its energy as low (2 out of 5). Short walks in the cool part of the day.",
+          "order": 0
+        },
+        {
+          "question": "Is a French Bulldog good for apartment living?",
+          "answer": "We rate it 5 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a French Bulldog shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "pug",
+        "whippet",
+        "cavalier-king-charles-spaniel"
+      ]
+    },
+    {
+      "name": "German Shepherd",
+      "slug": "german-shepherd",
+      "summary": "Intelligent, loyal and protective. Thrives with a job to do and an owner who enjoys training.",
+      "origin": "Germany",
+      "size": "large",
+      "weightKgMin": 22,
+      "weightKgMax": 40,
+      "heightCmMin": 55,
+      "heightCmMax": 65,
+      "lifespanMin": 11.3,
+      "lifespanMax": 11.3,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 5,
+        "grooming": 3,
+        "kidFriendly": 3,
+        "apartment": 1,
+        "beginnerFriendly": 2,
+        "aloneTolerance": 2,
+        "otherPets": 2,
+        "trainability": 5,
+        "watchdog": 5,
+        "quietness": 2
+      },
+      "careNotes": "Needs 1 to 2 hours of exercise plus training or scent games every day. Brush several times a week; daily during moults.",
+      "watchOut": "Can become anxious or reactive without early socialisation and steady training.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Pastor_aleman_a.jpg/800px-Pastor_aleman_a.jpg",
+        "width": 800,
+        "height": 640,
+        "alt": "A German Shepherd",
+        "author": "Erick Drumss Hernández",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Pastor_aleman_a.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/German_Shepherd",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a German Shepherd need?",
+          "answer": "We rate its energy as very high (5 out of 5). Needs 1 to 2 hours of exercise plus training or scent games every day.",
+          "order": 0
+        },
+        {
+          "question": "Is a German Shepherd good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a German Shepherd shed a lot?",
+          "answer": "We rate its shedding 5 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "australian-shepherd",
+        "australian-cattle-dog",
+        "border-collie"
+      ]
+    },
+    {
+      "name": "Golden Retriever",
+      "slug": "golden-retriever",
+      "summary": "Gentle, patient and sociable with people and other animals. A classic family dog that stays playful well into adulthood.",
+      "origin": "Scotland, United Kingdom",
+      "size": "large",
+      "weightKgMin": 25,
+      "weightKgMax": 34,
+      "heightCmMin": 51,
+      "heightCmMax": 61,
+      "lifespanMin": 13.2,
+      "lifespanMax": 13.2,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 4,
+        "shedding": 5,
+        "grooming": 3,
+        "kidFriendly": 5,
+        "apartment": 2,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 5,
+        "trainability": 5,
+        "watchdog": 1,
+        "quietness": 3
+      },
+      "careNotes": "An hour or more of exercise daily. Brush two or three times a week to manage the feathered coat, and check ears after swimming.",
+      "watchOut": "Constant shedding, and it dislikes being left alone for long days.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg",
+        "width": 800,
+        "height": 632,
+        "alt": "A Golden Retriever",
+        "author": "Janneke Vreugdenhil; derivative by Anka Friedrich",
+        "licence": "Public domain",
+        "licenceUrl": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Golden_Retriever",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Golden Retriever need?",
+          "answer": "We rate its energy as high (4 out of 5). An hour or more of exercise daily.",
+          "order": 0
+        },
+        {
+          "question": "Is a Golden Retriever good for apartment living?",
+          "answer": "We rate it 2 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Golden Retriever shed a lot?",
+          "answer": "We rate its shedding 5 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "labrador-retriever",
+        "bernese-mountain-dog",
+        "border-collie"
+      ]
+    },
+    {
+      "name": "Great Dane",
+      "slug": "great-dane",
+      "summary": "A giant with a gentle, easy-going nature. Calm indoors, but it needs room to stretch out.",
+      "origin": "Germany",
+      "size": "giant",
+      "weightKgMin": 50,
+      "weightKgMax": 90,
+      "heightCmMin": 72,
+      "heightCmMax": 90,
+      "lifespanMin": 10.6,
+      "lifespanMax": 10.6,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 2,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 4,
+        "apartment": 2,
+        "beginnerFriendly": 3,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 3,
+        "watchdog": 4,
+        "quietness": 4
+      },
+      "careNotes": "Moderate daily walks; avoid hard exercise around meals. Weekly brush. Everything costs more at this size, from food to vet bills.",
+      "watchOut": "Short lifespan and a high risk of bloat, a life-threatening stomach condition.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/8675eds_win.jpg",
+        "width": 800,
+        "height": 779,
+        "alt": "A Great Dane",
+        "author": "Markovade.pero (Serbian Wikipedia)",
+        "licence": "CC BY-SA 3.0 rs",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:8675eds_win.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Great_Dane",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, height"
+        },
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5414",
+          "licence": "CC0 1.0",
+          "covers": "weight"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Great Dane need?",
+          "answer": "We rate its energy as low (2 out of 5). Moderate daily walks; avoid hard exercise around meals.",
+          "order": 0
+        },
+        {
+          "question": "Is a Great Dane good for apartment living?",
+          "answer": "We rate it 2 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Great Dane shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "boxer",
+        "bernese-mountain-dog",
+        "rottweiler"
+      ]
+    },
+    {
+      "name": "Greyhound",
+      "slug": "greyhound",
+      "summary": "Built for short sprints, then happy to sleep most of the day. Retired racers make calm, gentle, quiet companions.",
+      "origin": "England",
+      "size": "large",
+      "weightKgMin": 25,
+      "weightKgMax": 40,
+      "heightCmMin": 68,
+      "heightCmMax": 76,
+      "lifespanMin": 11.5,
+      "lifespanMax": 11.5,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 2,
+        "shedding": 2,
+        "grooming": 1,
+        "kidFriendly": 4,
+        "apartment": 4,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 3,
+        "otherPets": 2,
+        "trainability": 3,
+        "watchdog": 1,
+        "quietness": 5
+      },
+      "careNotes": "Two short walks a day and a safe place for the occasional sprint. Wear a coat in cold weather; thin skin and little body fat.",
+      "watchOut": "Many have a strong chase instinct, so cats and small pets need careful introduction.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GraceTheGreyhound.jpg/800px-GraceTheGreyhound.jpg",
+        "width": 800,
+        "height": 600,
+        "alt": "A Greyhound",
+        "author": "Neurodoc",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Greyhound",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Greyhound need?",
+          "answer": "We rate its energy as low (2 out of 5). Two short walks a day and a safe place for the occasional sprint.",
+          "order": 0
+        },
+        {
+          "question": "Is a Greyhound good for apartment living?",
+          "answer": "We rate it 4 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Greyhound shed a lot?",
+          "answer": "We rate its shedding 2 out of 5. It sheds lightly; expect some hair around the house.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "whippet",
+        "staffordshire-bull-terrier",
+        "french-bulldog"
+      ]
+    },
+    {
+      "name": "Jack Russell Terrier",
+      "slug": "jack-russell-terrier",
+      "summary": "Small, fearless and seemingly battery-powered. A terrier that wants to chase, dig and explore all day.",
+      "origin": "United Kingdom",
+      "size": "small",
+      "weightKgMin": 5,
+      "weightKgMax": 6,
+      "heightCmMin": 25,
+      "heightCmMax": 30,
+      "lifespanMin": 13.3,
+      "lifespanMax": 13.3,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 3,
+        "apartment": 3,
+        "beginnerFriendly": 2,
+        "aloneTolerance": 2,
+        "otherPets": 1,
+        "trainability": 3,
+        "watchdog": 3,
+        "quietness": 2
+      },
+      "careNotes": "An hour or more of vigorous exercise daily plus games that use its brain. Secure fencing; it digs and climbs.",
+      "watchOut": "Strong prey drive: small pets and cats are often not safe with it.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Jack_Russell_Terrier_1.jpg/800px-Jack_Russell_Terrier_1.jpg",
+        "width": 800,
+        "height": 1200,
+        "alt": "A Jack Russell Terrier",
+        "author": "Plank",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_1.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jack_Russell_Terrier",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Jack Russell Terrier need?",
+          "answer": "We rate its energy as very high (5 out of 5). An hour or more of vigorous exercise daily plus games that use its brain.",
+          "order": 0
+        },
+        {
+          "question": "Is a Jack Russell Terrier good for apartment living?",
+          "answer": "We rate it 3 out of 5 for apartments. It can manage with enough daily exercise, but a yard helps.",
+          "order": 1
+        },
+        {
+          "question": "Does a Jack Russell Terrier shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "australian-cattle-dog",
+        "dachshund",
+        "staffordshire-bull-terrier"
+      ]
+    },
+    {
+      "name": "Labrador Retriever",
+      "slug": "labrador-retriever",
+      "summary": "Friendly, food-motivated and eager to please. One of the easiest big dogs to train, as long as it gets enough to do.",
+      "origin": "United Kingdom",
+      "size": "large",
+      "weightKgMin": 25,
+      "weightKgMax": 36,
+      "heightCmMin": 54,
+      "heightCmMax": 57,
+      "lifespanMin": 13.1,
+      "lifespanMax": 13.1,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 4,
+        "shedding": 4,
+        "grooming": 2,
+        "kidFriendly": 5,
+        "apartment": 2,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 5,
+        "watchdog": 2,
+        "quietness": 3
+      },
+      "careNotes": "Needs at least an hour of activity a day, ideally including swimming or fetch. Brush weekly, more during seasonal moults. Watch portions: Labradors gain weight easily.",
+      "watchOut": "Sheds heavily and will eat almost anything, so weight and bins both need managing.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yellow_Labrador_Retriever_2.jpg",
+        "width": 800,
+        "height": 534,
+        "alt": "A Labrador Retriever",
+        "author": "SixtyWeb",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellow_Labrador_Retriever_2.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Labrador_Retriever",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Labrador Retriever need?",
+          "answer": "We rate its energy as high (4 out of 5). Needs at least an hour of activity a day, ideally including swimming or fetch.",
+          "order": 0
+        },
+        {
+          "question": "Is a Labrador Retriever good for apartment living?",
+          "answer": "We rate it 2 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Labrador Retriever shed a lot?",
+          "answer": "We rate its shedding 4 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "golden-retriever",
+        "bernese-mountain-dog",
+        "boxer"
+      ]
+    },
+    {
+      "name": "Maltese",
+      "slug": "maltese",
+      "summary": "Tiny, gentle and devoted. A lap dog with a long white coat that sheds very little.",
+      "origin": "Central Mediterranean (Italy)",
+      "size": "toy",
+      "weightKgMin": 3,
+      "weightKgMax": 4,
+      "heightCmMin": 20,
+      "heightCmMax": 25,
+      "lifespanMin": 13.1,
+      "lifespanMax": 13.1,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 2,
+        "shedding": 1,
+        "grooming": 5,
+        "kidFriendly": 3,
+        "apartment": 5,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 3,
+        "watchdog": 3,
+        "quietness": 2
+      },
+      "careNotes": "Short walks and indoor play. Brush every day and keep the face clean to avoid tear staining. Regular dental care.",
+      "watchOut": "Fragile size suits homes with older or no children; it can be prone to separation anxiety.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maltezer_Vereniging_Belgie.jpg",
+        "width": 800,
+        "height": 943,
+        "alt": "A Maltese",
+        "author": "Maltezervereniging",
+        "licence": "Public domain",
+        "licenceUrl": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Maltezer_Vereniging_Belgie.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maltese_dog",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Maltese need?",
+          "answer": "We rate its energy as low (2 out of 5). Short walks and indoor play.",
+          "order": 0
+        },
+        {
+          "question": "Is a Maltese good for apartment living?",
+          "answer": "We rate it 5 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Maltese shed a lot?",
+          "answer": "We rate its shedding 1 out of 5. It sheds very little, which some people with allergies find easier. No dog is truly allergy-free.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "bichon-frise",
+        "shih-tzu",
+        "miniature-poodle"
+      ]
+    },
+    {
+      "name": "Miniature Poodle",
+      "slug": "miniature-poodle",
+      "summary": "Clever, lively and easy to train, in a convenient size. The low-shedding coat makes it a common pick for allergy-prone homes.",
+      "origin": "Germany or France",
+      "size": "small",
+      "weightKgMin": 4.5,
+      "weightKgMax": 7,
+      "heightCmMin": 28,
+      "heightCmMax": 35,
+      "lifespanMin": 14,
+      "lifespanMax": 14,
+      "lifespanNote": "Median for all Poodle sizes in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 1,
+        "grooming": 5,
+        "kidFriendly": 4,
+        "apartment": 4,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 4,
+        "trainability": 5,
+        "watchdog": 3,
+        "quietness": 3
+      },
+      "careNotes": "Around an hour of walks and play a day. The curly coat needs brushing several times a week and a professional clip every 4 to 8 weeks.",
+      "watchOut": "Grooming is a real ongoing cost in time or money.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Miniature_Poodle_stacked.jpg/800px-Miniature_Poodle_stacked.jpg",
+        "width": 800,
+        "height": 762,
+        "alt": "A Miniature Poodle",
+        "author": "Belinda",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Miniature_Poodle_stacked.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Poodle",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Miniature Poodle need?",
+          "answer": "We rate its energy as moderate (3 out of 5). Around an hour of walks and play a day.",
+          "order": 0
+        },
+        {
+          "question": "Is a Miniature Poodle good for apartment living?",
+          "answer": "We rate it 4 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Miniature Poodle shed a lot?",
+          "answer": "We rate its shedding 1 out of 5. It sheds very little, which some people with allergies find easier. No dog is truly allergy-free.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "bichon-frise",
+        "english-cocker-spaniel",
+        "shih-tzu"
+      ]
+    },
+    {
+      "name": "Miniature Schnauzer",
+      "slug": "miniature-schnauzer",
+      "summary": "Alert, spirited and friendly, with a trademark beard. A small terrier-type that is easy to live with and sheds little.",
+      "origin": "Germany",
+      "size": "small",
+      "weightKgMin": 4,
+      "weightKgMax": 8,
+      "heightCmMin": 30,
+      "heightCmMax": 35,
+      "lifespanMin": 13.3,
+      "lifespanMax": 13.3,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 1,
+        "grooming": 4,
+        "kidFriendly": 4,
+        "apartment": 4,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 3,
+        "trainability": 4,
+        "watchdog": 5,
+        "quietness": 1
+      },
+      "careNotes": "About an hour of walks and play daily. Brush weekly and have the wiry coat clipped or hand-stripped every 6 to 8 weeks.",
+      "watchOut": "Quick to bark at anything new, which can be an issue in apartments.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/%D0%9F%D0%B8%D1%82%D0%BE%D0%BC%D0%BD%D0%B8%D0%BA_%22%D0%90%D1%81%D1%81%D0%BE%D0%BD_%D0%90%D1%80%D0%B8%22_%D0%A6%D0%B2%D0%B5%D1%80%D0%B3%D1%88%D0%BD%D0%B0%D1%83%D1%86%D0%B5%D1%80%D1%8B_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5_%D0%B8_%D1%87%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%81_%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BC_12.jpg/800px-%D0%9F%D0%B8%D1%82%D0%BE%D0%BC%D0%BD%D0%B8%D0%BA_%22%D0%90%D1%81%D1%81%D0%BE%D0%BD_%D0%90%D1%80%D0%B8%22_%D0%A6%D0%B2%D0%B5%D1%80%D0%B3%D1%88%D0%BD%D0%B0%D1%83%D1%86%D0%B5%D1%80%D1%8B_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5_%D0%B8_%D1%87%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%81_%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BC_12.jpg",
+        "width": 800,
+        "height": 589,
+        "alt": "A Miniature Schnauzer",
+        "author": "Zorik07",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D1%82%D0%BE%D0%BC%D0%BD%D0%B8%D0%BA_%22%D0%90%D1%81%D1%81%D0%BE%D0%BD_%D0%90%D1%80%D0%B8%22_%D0%A6%D0%B2%D0%B5%D1%80%D0%B3%D1%88%D0%BD%D0%B0%D1%83%D1%86%D0%B5%D1%80%D1%8B_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B5_%D0%B8_%D1%87%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%81_%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BC_12.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Miniature_Schnauzer",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Miniature Schnauzer need?",
+          "answer": "We rate its energy as moderate (3 out of 5). About an hour of walks and play daily.",
+          "order": 0
+        },
+        {
+          "question": "Is a Miniature Schnauzer good for apartment living?",
+          "answer": "We rate it 4 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Miniature Schnauzer shed a lot?",
+          "answer": "We rate its shedding 1 out of 5. It sheds very little, which some people with allergies find easier. No dog is truly allergy-free.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "miniature-poodle",
+        "maltese",
+        "dachshund"
+      ]
+    },
+    {
+      "name": "Pug",
+      "slug": "pug",
+      "summary": "Charming, sociable and a born companion. Content with a short walk and plenty of company.",
+      "origin": "China",
+      "size": "small",
+      "weightKgMin": 6.35,
+      "weightKgMax": 8.16,
+      "heightCmMin": 30,
+      "heightCmMax": 30,
+      "lifespanMin": 11.6,
+      "lifespanMax": 11.6,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 2,
+        "shedding": 4,
+        "grooming": 1,
+        "kidFriendly": 5,
+        "apartment": 5,
+        "beginnerFriendly": 5,
+        "aloneTolerance": 3,
+        "otherPets": 5,
+        "trainability": 3,
+        "watchdog": 1,
+        "quietness": 4
+      },
+      "careNotes": "Short walks in cool weather. Clean the wrinkles daily. Sheds more than its short coat suggests.",
+      "watchOut": "Flat face causes breathing trouble and overheating, and it puts on weight easily.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/2.5-year-old_fawn_male_pug.jpg/800px-2.5-year-old_fawn_male_pug.jpg",
+        "width": 800,
+        "height": 699,
+        "alt": "A Pug",
+        "author": "Abuk SABUK",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2.5-year-old_fawn_male_pug.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pug",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight"
+        },
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q38698",
+          "licence": "CC0 1.0",
+          "covers": "height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Pug need?",
+          "answer": "We rate its energy as low (2 out of 5). Short walks in cool weather.",
+          "order": 0
+        },
+        {
+          "question": "Is a Pug good for apartment living?",
+          "answer": "We rate it 5 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Pug shed a lot?",
+          "answer": "We rate its shedding 4 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "french-bulldog",
+        "cavalier-king-charles-spaniel",
+        "whippet"
+      ]
+    },
+    {
+      "name": "Rottweiler",
+      "slug": "rottweiler",
+      "summary": "Calm, confident and protective of its family. Powerful and intelligent, best with an experienced, consistent owner.",
+      "origin": "Germany",
+      "size": "giant",
+      "weightKgMin": 35,
+      "weightKgMax": 60,
+      "heightCmMin": 56,
+      "heightCmMax": 69,
+      "lifespanMin": 10.6,
+      "lifespanMax": 10.6,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 3,
+        "grooming": 1,
+        "kidFriendly": 3,
+        "apartment": 1,
+        "beginnerFriendly": 1,
+        "aloneTolerance": 2,
+        "otherPets": 2,
+        "trainability": 4,
+        "watchdog": 5,
+        "quietness": 4
+      },
+      "careNotes": "An hour or more of exercise plus obedience work. Weekly brush. Early, ongoing socialisation is essential.",
+      "watchOut": "Size and guarding instinct mean training is not optional.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Rottweiler_Moletai_May_2014.2.jpg",
+        "width": 800,
+        "height": 1170,
+        "alt": "A Rottweiler",
+        "author": "Томасина",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Rottweiler_Moletai_May_2014.2.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rottweiler",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Rottweiler need?",
+          "answer": "We rate its energy as moderate (3 out of 5). An hour or more of exercise plus obedience work.",
+          "order": 0
+        },
+        {
+          "question": "Is a Rottweiler good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Rottweiler shed a lot?",
+          "answer": "We rate its shedding 3 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "great-dane",
+        "boxer",
+        "australian-cattle-dog"
+      ]
+    },
+    {
+      "name": "Shiba Inu",
+      "slug": "shiba-inu",
+      "summary": "Bold, alert and cat-like in its independence. Clean and quiet, but very much its own dog.",
+      "origin": "Japan",
+      "size": "small",
+      "weightKgMin": 8,
+      "weightKgMax": 10,
+      "heightCmMin": 33,
+      "heightCmMax": 43,
+      "lifespanMin": 14.6,
+      "lifespanMax": 14.6,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 4,
+        "grooming": 2,
+        "kidFriendly": 2,
+        "apartment": 3,
+        "beginnerFriendly": 1,
+        "aloneTolerance": 3,
+        "otherPets": 2,
+        "trainability": 2,
+        "watchdog": 4,
+        "quietness": 4
+      },
+      "careNotes": "About an hour of walking a day, on lead: recall is famously unreliable. Brush weekly, daily when moulting.",
+      "watchOut": "Independent and strong-willed; it is not a dog that aims to please.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Shiba_inu_taiki.jpg/800px-Shiba_inu_taiki.jpg",
+        "width": 800,
+        "height": 943,
+        "alt": "A Shiba Inu",
+        "author": "Roberto Vasarri",
+        "licence": "Public domain",
+        "licenceUrl": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Shiba_inu_taiki.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shiba_Inu",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Shiba Inu need?",
+          "answer": "We rate its energy as moderate (3 out of 5). About an hour of walking a day, on lead: recall is famously unreliable.",
+          "order": 0
+        },
+        {
+          "question": "Is a Shiba Inu good for apartment living?",
+          "answer": "We rate it 3 out of 5 for apartments. It can manage with enough daily exercise, but a yard helps.",
+          "order": 1
+        },
+        {
+          "question": "Does a Shiba Inu shed a lot?",
+          "answer": "We rate its shedding 4 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "jack-russell-terrier",
+        "australian-cattle-dog",
+        "dachshund"
+      ]
+    },
+    {
+      "name": "Shih Tzu",
+      "slug": "shih-tzu",
+      "summary": "Affectionate, outgoing and happy indoors. Bred purely as a companion, and it shows.",
+      "origin": "Tibet",
+      "size": "small",
+      "weightKgMin": 4,
+      "weightKgMax": 7.5,
+      "heightCmMin": 20,
+      "heightCmMax": 28,
+      "lifespanMin": 12.8,
+      "lifespanMax": 12.8,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 2,
+        "shedding": 1,
+        "grooming": 5,
+        "kidFriendly": 4,
+        "apartment": 5,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 3,
+        "otherPets": 4,
+        "trainability": 3,
+        "watchdog": 2,
+        "quietness": 4
+      },
+      "careNotes": "Short daily walks. Daily brushing if the coat is kept long, or a short 'puppy clip' every 6 to 8 weeks. Keep the eyes clean.",
+      "watchOut": "High grooming needs and a short face that can make it sensitive to heat.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Shih_Tzu_portrait_show_dog.jpg",
+        "width": 800,
+        "height": 1203,
+        "alt": "A Shih Tzu",
+        "author": "danny O.",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Shih_Tzu_portrait_show_dog.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shih_Tzu",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Shih Tzu need?",
+          "answer": "We rate its energy as low (2 out of 5). Short daily walks.",
+          "order": 0
+        },
+        {
+          "question": "Is a Shih Tzu good for apartment living?",
+          "answer": "We rate it 5 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Shih Tzu shed a lot?",
+          "answer": "We rate its shedding 1 out of 5. It sheds very little, which some people with allergies find easier. No dog is truly allergy-free.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "bichon-frise",
+        "maltese",
+        "miniature-poodle"
+      ]
+    },
+    {
+      "name": "Siberian Husky",
+      "slug": "siberian-husky",
+      "summary": "Friendly, independent and built to run. Gets on with people but has its own ideas about following instructions.",
+      "origin": "Siberia, Russia",
+      "size": "medium",
+      "weightKgMin": 16,
+      "weightKgMax": 27,
+      "heightCmMin": 51,
+      "heightCmMax": 60,
+      "lifespanMin": 11.9,
+      "lifespanMax": 11.9,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 5,
+        "shedding": 5,
+        "grooming": 3,
+        "kidFriendly": 4,
+        "apartment": 1,
+        "beginnerFriendly": 1,
+        "aloneTolerance": 1,
+        "otherPets": 2,
+        "trainability": 2,
+        "watchdog": 1,
+        "quietness": 2
+      },
+      "careNotes": "Two hours of exercise a day, ideally running. Brush weekly, daily during the twice-yearly coat 'blow'. Struggles in hot weather.",
+      "watchOut": "Escape artist with a strong prey drive; it does badly left alone and in Australian heat.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Siberian_Husky_-_Mika.jpg",
+        "width": 800,
+        "height": 800,
+        "alt": "A Siberian Husky",
+        "author": "ShonMichaeli",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Siberian_Husky_-_Mika.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Siberian_Husky",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Siberian Husky need?",
+          "answer": "We rate its energy as very high (5 out of 5). Two hours of exercise a day, ideally running.",
+          "order": 0
+        },
+        {
+          "question": "Is a Siberian Husky good for apartment living?",
+          "answer": "We rate it 1 out of 5 for apartments. It is happier with more space and a yard to use.",
+          "order": 1
+        },
+        {
+          "question": "Does a Siberian Husky shed a lot?",
+          "answer": "We rate its shedding 5 out of 5. Expect regular hair on floors and furniture, more during seasonal moults.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "border-collie",
+        "jack-russell-terrier",
+        "australian-kelpie"
+      ]
+    },
+    {
+      "name": "Staffordshire Bull Terrier",
+      "slug": "staffordshire-bull-terrier",
+      "summary": "Muscular, cheerful and devoted to its people. Famous for loving children and wanting to be close to the family.",
+      "origin": "United Kingdom",
+      "size": "medium",
+      "weightKgMin": 11,
+      "weightKgMax": 17,
+      "heightCmMin": 36,
+      "heightCmMax": 41,
+      "lifespanMin": 12,
+      "lifespanMax": 12,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 4,
+        "shedding": 2,
+        "grooming": 1,
+        "kidFriendly": 4,
+        "apartment": 3,
+        "beginnerFriendly": 3,
+        "aloneTolerance": 2,
+        "otherPets": 2,
+        "trainability": 3,
+        "watchdog": 2,
+        "quietness": 4
+      },
+      "careNotes": "About an hour of exercise a day and strong chew toys. The short coat needs only a quick weekly brush.",
+      "watchOut": "Can be reactive with other dogs, so early socialisation and a solid recall matter.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Staffie.jpg/800px-Staffie.jpg",
+        "width": 800,
+        "height": 1155,
+        "alt": "A Staffordshire Bull Terrier",
+        "author": "Aixeneta",
+        "licence": "Public domain",
+        "licenceUrl": null,
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Staffie.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Staffordshire_Bull_Terrier",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Staffordshire Bull Terrier need?",
+          "answer": "We rate its energy as high (4 out of 5). About an hour of exercise a day and strong chew toys.",
+          "order": 0
+        },
+        {
+          "question": "Is a Staffordshire Bull Terrier good for apartment living?",
+          "answer": "We rate it 3 out of 5 for apartments. It can manage with enough daily exercise, but a yard helps.",
+          "order": 1
+        },
+        {
+          "question": "Does a Staffordshire Bull Terrier shed a lot?",
+          "answer": "We rate its shedding 2 out of 5. It sheds lightly; expect some hair around the house.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "whippet",
+        "boxer",
+        "greyhound"
+      ]
+    },
+    {
+      "name": "Whippet",
+      "slug": "whippet",
+      "summary": "A smaller sighthound: affectionate, quiet indoors and lightning fast outside.",
+      "origin": "United Kingdom",
+      "size": "medium",
+      "weightKgMin": 11,
+      "weightKgMax": 18,
+      "heightCmMin": 44,
+      "heightCmMax": 51,
+      "lifespanMin": 13.4,
+      "lifespanMax": 13.4,
+      "lifespanNote": "Median lifespan in a large UK study",
+      "traits": {
+        "energy": 3,
+        "shedding": 2,
+        "grooming": 1,
+        "kidFriendly": 4,
+        "apartment": 4,
+        "beginnerFriendly": 4,
+        "aloneTolerance": 2,
+        "otherPets": 2,
+        "trainability": 3,
+        "watchdog": 1,
+        "quietness": 5
+      },
+      "careNotes": "A daily walk plus a chance to run off-lead in a secure area. Minimal grooming; needs a warm bed and a jumper in winter.",
+      "watchOut": "Will chase anything small that runs, and recall can vanish mid-chase.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Whippet_stacked.jpg",
+        "width": 800,
+        "height": 601,
+        "alt": "A Whippet",
+        "author": "Sagaciousphil",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Whippet_stacked.jpg"
+      },
+      "sources": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Whippet",
+          "licence": "CC BY-SA 4.0",
+          "covers": "origin, weight, height"
+        },
+        {
+          "label": "McMillan et al. 2024, Scientific Reports 14:531",
+          "url": "https://doi.org/10.1038/s41598-023-50458-w",
+          "licence": "CC BY 4.0",
+          "covers": "lifespan"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much exercise does a Whippet need?",
+          "answer": "We rate its energy as moderate (3 out of 5). A daily walk plus a chance to run off-lead in a secure area.",
+          "order": 0
+        },
+        {
+          "question": "Is a Whippet good for apartment living?",
+          "answer": "We rate it 4 out of 5 for apartments. It usually settles well in a smaller home if its exercise needs are met.",
+          "order": 1
+        },
+        {
+          "question": "Does a Whippet shed a lot?",
+          "answer": "We rate its shedding 2 out of 5. It sheds lightly; expect some hair around the house.",
+          "order": 2
+        }
+      ],
+      "similarBreeds": [
+        "greyhound",
+        "staffordshire-bull-terrier",
+        "french-bulldog"
+      ]
+    }
+  ]
+}
