@@ -1,2 +1,3 @@
-// Scoring lives here. See docs/adr/0002-deterministic-scoring.md.
-export {};
+export * from './types';
+export * from './score';
+export * from './questions';

@@ -28,7 +28,17 @@ The plan, then what actually happened, step by step. Updated as each step finish
 - Booted Strapi 5.67 on SQLite to check the schemas: started cleanly.
 - Public role left with no permissions; the web app will read with a read-only API token.
 
-### Step 3: Seed data (in progress)
+### Step 3: Seed data (done, ratings awaiting review)
 - Wikidata SPARQL for origin, height, weight, lifespan and image per breed. Weights missing for 10 breeds, lifespans for most.
 - Wikipedia infoboxes for the gaps. Infoboxes no longer carry lifespan, so lifespan comes from Wikidata and from McMillan et al. 2024 (*Scientific Reports*, CC BY 4.0) where available.
 - Commons API for each image's author and licence: all 28 are public domain or Creative Commons.
+- PMC's download of the study's Supplementary Table 3 sits behind an anti-bot check; downloaded by hand, then read locally. It covers all 28 breeds.
+- `build_seed.py` turns the source file into `seed.json`: size from weight, templated FAQs, three similar breeds by trait distance.
+- Strapi bootstrap seeds an empty database in one transaction. Fresh SQLite run: 28 breeds, 84 FAQs, 10 questions, 84 similar links, all published, in about 1.5 s.
+- First seed run failed: one Commons URL is over 255 characters encoded. URL fields changed to text.
+- Image URLs can't be checked from the build workspace (upload.wikimedia.org not reachable); to check on the deployed site.
+
+### Step 4: Scoring (done)
+- 10 weighted dimensions, dealbreakers, surplus tie-break, reasons and a concern per breed (see `docs/adr/0002-deterministic-scoring.md`).
+- First reachability run over every answer combination: 5 of 28 breeds could never rank first. Added a priority question with three traits and merged home + yard (still 10 questions). Second run: 2 still unreachable (Cavalier, Bernese); adjusted one rating each to match standard breed descriptions. Third run: all 28 reachable.
+- 15 Vitest tests pass; 124,416 answer combinations checked in about 4 s.
