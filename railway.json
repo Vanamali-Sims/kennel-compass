@@ -1,0 +1,15 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "build": {
+    "builder": "RAILPACK",
+    "buildCommand": "pnpm --filter @kc/cms build",
+    "watchPatterns": ["apps/cms/**", "pnpm-lock.yaml", "railway.json"]
+  },
+  "deploy": {
+    "startCommand": "pnpm --filter @kc/cms start",
+    "healthcheckPath": "/_health",
+    "healthcheckTimeout": 300,
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 3
+  }
+}
