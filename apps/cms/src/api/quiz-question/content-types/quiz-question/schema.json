@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "quiz_questions",
+  "info": {
+    "singularName": "quiz-question",
+    "pluralName": "quiz-questions",
+    "displayName": "Quiz Question",
+    "description": "A quiz question. Wording and order are editable; 'key' and option values map to the scoring code"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "key": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "regex": "^[a-z][a-zA-Z]*$"
+    },
+    "prompt": {
+      "type": "string",
+      "required": true
+    },
+    "helpText": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer",
+      "required": true
+    },
+    "options": {
+      "type": "component",
+      "component": "quiz.option",
+      "repeatable": true,
+      "required": true
+    }
+  }
+}
