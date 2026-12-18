@@ -1,0 +1,19 @@
+# Decisions
+
+A running log of the choices made while building Kennel Compass, newest at the bottom. Each entry says what was decided, why, and what was given up. Longer write-ups live in `docs/adr/`.
+
+| # | Date | Decision | Why | Trade-off |
+|---|---|---|---|---|
+| 1 | 2026-12-18 | Name the product **Kennel Compass** | Plain, describes the job (pointing you to a breed), leaves room for cats later | None of note |
+| 2 | 2026-12-18 | Front end on **Vercel Hobby** (free) | Next.js host with preview deploys per pull request; the site is static plus ISR so the free tier is enough | Hobby is for non-commercial use, which fits a portfolio project |
+| 3 | 2026-12-18 | Strapi on **Railway Hobby** (US$5/month) with Serverless (sleep when idle) and a $10 hard spend limit | Strapi Cloud's free plan ended July 2026; free Render/Railway instances have 512 MB, below Strapi's stated 2 GB; Railway Hobby lifts the memory cap and sleeping keeps usage inside the included $5 | First admin request after idle waits for a cold start; visitors never hit Strapi so they never see it |
+| 4 | 2026-12-18 | Postgres on **Neon Free** | No expiry (Render's free Postgres expires after 30 days), 1 GB per project, scales to zero | 5-minute scale-to-zero adds a small delay on the first query after idle |
+| 5 | 2026-12-18 | Images stored as **Wikimedia Commons URLs with attribution fields**, no upload provider | Avoids Cloudinary and an ephemeral-disk problem; every image needs licence and author shown anyway | Editors paste a URL rather than uploading a file |
+| 6 | 2026-12-18 | Build in a cloud workspace and sync the repo to the local `pet` folder through git | Keeps hundreds of MB of `node_modules` out of OneDrive | Local folder is a git clone, so run `pnpm install` there before running anything |
+| 7 | 2026-12-18 | Commits authored as **Vanamali Sims &lt;isvanamali@gmail.com&gt;**, the identity used in my other repos | Consistent history on my GitHub profile | — |
+| 8 | 2026-12-18 | Secret scanning with the **gitleaks GitHub Action** rather than a downloaded binary | Runs in CI on every PR over full history; nothing downloaded and executed locally | Only runs once code is pushed |
+| 9 | 2026-12-18 | Postgres pool **min 0, 10 s idle timeout** | Strapi's default keeps 2 connections open forever, so Railway never sleeps and Neon never scales down | First query after idle opens a new connection |
+| 10 | 2026-12-18 | Quiz **wording and order editable in Strapi; weights stay in code** | A CMS edit can't silently change who gets recommended; weights are unit-tested | Changing a weight needs a code change and a PR |
+| 11 | 2026-12-18 | Facts from **Wikidata (CC0)** first, gaps from **Wikipedia infoboxes (CC BY-SA 4.0)**, source recorded per field | Open licences, traceable; Wikidata alone was missing weights for 10 of 28 breeds | Two sources to credit |
+| 12 | 2026-12-18 | Height and lifespan stored as **decimals**, lifespan optional | Some sources give a single value (e.g. 31.5 cm); Wikipedia infoboxes no longer list lifespan | A breed page can show "not recorded in our sources" |
+| 13 | 2026-12-18 | Trait ratings are **my own editorial 1–5 scores**, labelled as such on the site | Breed-club ratings (e.g. AKC) are copyrighted; editorial scores are honest about being judgement | Ratings are opinion, reviewed before publishing |
