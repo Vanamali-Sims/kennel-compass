@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_quiz_options",
+  "info": {
+    "displayName": "Option",
+    "description": "One answer. 'value' must match a value the scoring code knows."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "helpText": {
+      "type": "string"
+    }
+  }
+}

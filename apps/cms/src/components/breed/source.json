@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_breed_sources",
+  "info": {
+    "displayName": "Source",
+    "description": "Where a fact came from, and its licence"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "licence": {
+      "type": "string",
+      "required": true
+    },
+    "covers": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
