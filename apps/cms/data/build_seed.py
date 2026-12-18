@@ -138,7 +138,8 @@ def main():
             "lifespanMin": life[0] if life else None,
             "lifespanMax": life[1] if life else None,
             "lifespanNote": (
-                "Median lifespan in a large UK study" if life and b["life_src"] == "MC"
+                b["life_note"] if b.get("life_note")
+                else "Median lifespan in a large UK study" if life and b["life_src"] == "MC"
                 else "Typical range from Wikidata" if life
                 else "Not recorded in our sources"
             ),
