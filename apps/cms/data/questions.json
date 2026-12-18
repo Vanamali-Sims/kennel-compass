@@ -1,0 +1,247 @@
+[
+  {
+    "key": "home",
+    "prompt": "Where would the dog live?",
+    "helpText": null,
+    "order": 1,
+    "options": [
+      {
+        "label": "Apartment or unit, no yard",
+        "value": "apartment",
+        "helpText": null
+      },
+      {
+        "label": "Townhouse or unit with a courtyard",
+        "value": "courtyard",
+        "helpText": null
+      },
+      {
+        "label": "House with a small yard",
+        "value": "smallYard",
+        "helpText": null
+      },
+      {
+        "label": "House with a big, fenced yard",
+        "value": "bigYard",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "activity",
+    "prompt": "How much exercise can you give a dog each day?",
+    "helpText": "Walks, runs and active play all count.",
+    "order": 2,
+    "options": [
+      {
+        "label": "Under 30 minutes",
+        "value": "under30",
+        "helpText": null
+      },
+      {
+        "label": "30 to 60 minutes",
+        "value": "from30to60",
+        "helpText": null
+      },
+      {
+        "label": "1 to 2 hours",
+        "value": "from60to120",
+        "helpText": null
+      },
+      {
+        "label": "More than 2 hours",
+        "value": "over120",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "experience",
+    "prompt": "How much experience do you have with dogs?",
+    "helpText": null,
+    "order": 3,
+    "options": [
+      {
+        "label": "This would be my first dog",
+        "value": "firstDog",
+        "helpText": null
+      },
+      {
+        "label": "I've had a dog before",
+        "value": "some",
+        "helpText": null
+      },
+      {
+        "label": "I've trained several dogs",
+        "value": "experienced",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "allergies",
+    "prompt": "Does anyone at home have dog allergies?",
+    "helpText": "No breed is allergy-free, but low-shedding coats can help.",
+    "order": 4,
+    "options": [
+      {
+        "label": "No",
+        "value": "no",
+        "helpText": null
+      },
+      {
+        "label": "Yes",
+        "value": "yes",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "kids",
+    "prompt": "Are there children at home?",
+    "helpText": null,
+    "order": 5,
+    "options": [
+      {
+        "label": "No children",
+        "value": "none",
+        "helpText": null
+      },
+      {
+        "label": "Children aged 6 and over",
+        "value": "older",
+        "helpText": null
+      },
+      {
+        "label": "Children under 6",
+        "value": "young",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "otherPets",
+    "prompt": "Any other pets?",
+    "helpText": null,
+    "order": 6,
+    "options": [
+      {
+        "label": "No other pets",
+        "value": "none",
+        "helpText": null
+      },
+      {
+        "label": "Another dog",
+        "value": "dogs",
+        "helpText": null
+      },
+      {
+        "label": "A cat",
+        "value": "cats",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "grooming",
+    "prompt": "How much grooming are you happy to do?",
+    "helpText": null,
+    "order": 7,
+    "options": [
+      {
+        "label": "As little as possible",
+        "value": "minimal",
+        "helpText": null
+      },
+      {
+        "label": "A good brush once a week",
+        "value": "weekly",
+        "helpText": null
+      },
+      {
+        "label": "Daily brushing and regular clips are fine",
+        "value": "daily",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "size",
+    "prompt": "What size dog would you like?",
+    "helpText": null,
+    "order": 8,
+    "options": [
+      {
+        "label": "Small",
+        "value": "small",
+        "helpText": null
+      },
+      {
+        "label": "Medium",
+        "value": "medium",
+        "helpText": null
+      },
+      {
+        "label": "Large",
+        "value": "large",
+        "helpText": null
+      },
+      {
+        "label": "I don't mind",
+        "value": "any",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "alone",
+    "prompt": "On a typical weekday, how long would the dog be home alone?",
+    "helpText": null,
+    "order": 9,
+    "options": [
+      {
+        "label": "Under 4 hours",
+        "value": "under4",
+        "helpText": null
+      },
+      {
+        "label": "4 to 8 hours",
+        "value": "from4to8",
+        "helpText": null
+      },
+      {
+        "label": "More than 8 hours",
+        "value": "over8",
+        "helpText": null
+      }
+    ]
+  },
+  {
+    "key": "priority",
+    "prompt": "What would you most like from your dog?",
+    "helpText": null,
+    "order": 10,
+    "options": [
+      {
+        "label": "A training partner for sports, tricks and long outings",
+        "value": "trainingPartner",
+        "helpText": null
+      },
+      {
+        "label": "A watchful dog that lets me know when someone is around",
+        "value": "guardian",
+        "helpText": null
+      },
+      {
+        "label": "A calm, quiet housemate",
+        "value": "quiet",
+        "helpText": null
+      },
+      {
+        "label": "No strong preference",
+        "value": "noPreference",
+        "helpText": null
+      }
+    ]
+  }
+]
