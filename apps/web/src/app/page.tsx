@@ -16,7 +16,7 @@ const SHORTCUTS = [
 
 export default async function HomePage() {
   const breeds = await getBreeds();
-  const hero = ['australian-kelpie', 'cavalier-king-charles-spaniel', 'greyhound']
+  const hero = ['border-collie', 'bernese-mountain-dog', 'maltese']
     .map((s) => breeds.find((b) => b.slug === s))
     .filter((b) => b !== undefined);
 
@@ -54,14 +54,14 @@ export default async function HomePage() {
           <p className="mt-4 text-sm text-slate">About two minutes. Nothing to sign up for, nothing stored.</p>
         </div>
 
-        <div className="relative grid grid-cols-6 grid-rows-[auto_auto] gap-3" aria-label="Three of the breeds in the guide">
+        <div className="relative grid grid-cols-2 gap-3" role="group" aria-label="Three of the breeds in the guide">
           {hero[0] && (
-            <BreedPhoto image={hero[0].image} sizes="(min-width: 768px) 30vw, 70vw" priority className="col-span-4 row-span-1" />
+            <BreedPhoto image={hero[0].image} sizes="(min-width: 768px) 42vw, 92vw" priority className="col-span-2" />
           )}
-          {hero[1] && <BreedPhoto image={hero[1].image} sizes="(min-width: 768px) 18vw, 40vw" className="col-span-2 self-end" />}
-          {hero[2] && <BreedPhoto image={hero[2].image} sizes="(min-width: 768px) 22vw, 50vw" className="col-span-3 col-start-3" />}
-          <div className="absolute -left-3 bottom-6 hidden rounded-full bg-paper p-2 text-ink shadow-[0_0_0_2px_#1D2B27] md:block">
-            <CompassMark size={56} angle={-20} />
+          {hero[1] && <BreedPhoto image={hero[1].image} sizes="(min-width: 768px) 21vw, 46vw" />}
+          {hero[2] && <BreedPhoto image={hero[2].image} sizes="(min-width: 768px) 21vw, 46vw" />}
+          <div className="absolute -left-4 -top-4 rounded-full bg-paper p-1.5 text-ink shadow-[0_0_0_2px_#1D2B27]">
+            <CompassMark size={48} angle={-20} />
           </div>
         </div>
       </section>
