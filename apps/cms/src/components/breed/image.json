@@ -7,7 +7,7 @@
   "options": {},
   "attributes": {
     "url": {
-      "type": "string",
+      "type": "text",
       "required": true
     },
     "width": {
@@ -31,10 +31,10 @@
       "required": true
     },
     "licenceUrl": {
-      "type": "string"
+      "type": "text"
     },
     "sourcePage": {
-      "type": "string",
+      "type": "text",
       "required": true
     }
   }
