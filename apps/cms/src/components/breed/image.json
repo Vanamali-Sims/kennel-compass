@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_breed_images",
+  "info": {
+    "displayName": "Image",
+    "description": "A Wikimedia Commons image stored by URL, with attribution"
+  },
+  "options": {},
+  "attributes": {
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "width": {
+      "type": "integer",
+      "required": true
+    },
+    "height": {
+      "type": "integer",
+      "required": true
+    },
+    "alt": {
+      "type": "string",
+      "required": true
+    },
+    "author": {
+      "type": "string",
+      "required": true
+    },
+    "licence": {
+      "type": "string",
+      "required": true
+    },
+    "licenceUrl": {
+      "type": "string"
+    },
+    "sourcePage": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "kind": "collectionType",
+  "collectionName": "breeds",
+  "info": {
+    "singularName": "breed",
+    "pluralName": "breeds",
+    "displayName": "Breed",
+    "description": "A dog breed: facts, editorial trait ratings, care notes and sources"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "summary": {
+      "type": "text",
+      "required": true,
+      "maxLength": 300
+    },
+    "origin": {
+      "type": "string",
+      "required": true
+    },
+    "size": {
+      "type": "enumeration",
+      "enum": [
+        "toy",
+        "small",
+        "medium",
+        "large",
+        "giant"
+      ],
+      "required": true
+    },
+    "weightKgMin": {
+      "type": "decimal",
+      "required": true
+    },
+    "weightKgMax": {
+      "type": "decimal",
+      "required": true
+    },
+    "heightCmMin": {
+      "type": "decimal",
+      "required": true
+    },
+    "heightCmMax": {
+      "type": "decimal",
+      "required": true
+    },
+    "lifespanMin": {
+      "type": "decimal"
+    },
+    "lifespanMax": {
+      "type": "decimal"
+    },
+    "traits": {
+      "type": "component",
+      "component": "breed.traits",
+      "repeatable": false,
+      "required": true
+    },
+    "careNotes": {
+      "type": "text",
+      "required": true
+    },
+    "watchOut": {
+      "type": "text",
+      "required": true
+    },
+    "image": {
+      "type": "component",
+      "component": "breed.image",
+      "repeatable": false
+    },
+    "sources": {
+      "type": "component",
+      "component": "breed.source",
+      "repeatable": true
+    },
+    "faqs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::faq.faq",
+      "mappedBy": "breed"
+    },
+    "similarBreeds": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::breed.breed"
+    },
+    "lifespanNote": {
+      "type": "string"
+    }
+  }
+}

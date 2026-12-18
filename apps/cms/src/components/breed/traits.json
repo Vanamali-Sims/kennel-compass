@@ -1,0 +1,58 @@
+{
+  "collectionName": "components_breed_traits",
+  "info": {
+    "displayName": "Traits",
+    "description": "Editorial 1-5 ratings. 1 = low, 5 = high."
+  },
+  "options": {},
+  "attributes": {
+    "energy": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "shedding": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "grooming": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "kidFriendly": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "apartment": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "beginnerFriendly": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "aloneTolerance": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "otherPets": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    }
+  }
+}
