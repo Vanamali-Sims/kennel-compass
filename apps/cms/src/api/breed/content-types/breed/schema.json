@@ -51,20 +51,18 @@
       "required": true
     },
     "heightCmMin": {
-      "type": "integer",
+      "type": "decimal",
       "required": true
     },
     "heightCmMax": {
-      "type": "integer",
+      "type": "decimal",
       "required": true
     },
     "lifespanMin": {
-      "type": "integer",
-      "required": true
+      "type": "decimal"
     },
     "lifespanMax": {
-      "type": "integer",
-      "required": true
+      "type": "decimal"
     },
     "traits": {
       "type": "component",
@@ -100,6 +98,9 @@
       "type": "relation",
       "relation": "manyToMany",
       "target": "api::breed.breed"
+    },
+    "lifespanNote": {
+      "type": "string"
     }
   }
 }
