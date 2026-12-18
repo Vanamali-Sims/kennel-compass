@@ -497,11 +497,12 @@ export interface ApiBreedBreed extends Struct.CollectionTypeSchema {
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     faqs: Schema.Attribute.Relation<'oneToMany', 'api::faq.faq'>;
-    heightCmMax: Schema.Attribute.Integer & Schema.Attribute.Required;
-    heightCmMin: Schema.Attribute.Integer & Schema.Attribute.Required;
+    heightCmMax: Schema.Attribute.Decimal & Schema.Attribute.Required;
+    heightCmMin: Schema.Attribute.Decimal & Schema.Attribute.Required;
     image: Schema.Attribute.Component<'breed.image', false>;
-    lifespanMax: Schema.Attribute.Integer & Schema.Attribute.Required;
-    lifespanMin: Schema.Attribute.Integer & Schema.Attribute.Required;
+    lifespanMax: Schema.Attribute.Decimal;
+    lifespanMin: Schema.Attribute.Decimal;
+    lifespanNote: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::breed.breed'> &
       Schema.Attribute.Private;

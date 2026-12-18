@@ -11,9 +11,9 @@ export interface BreedImage extends Struct.ComponentSchema {
     author: Schema.Attribute.String & Schema.Attribute.Required;
     height: Schema.Attribute.Integer & Schema.Attribute.Required;
     licence: Schema.Attribute.String & Schema.Attribute.Required;
-    licenceUrl: Schema.Attribute.String;
-    sourcePage: Schema.Attribute.String & Schema.Attribute.Required;
-    url: Schema.Attribute.String & Schema.Attribute.Required;
+    licenceUrl: Schema.Attribute.Text;
+    sourcePage: Schema.Attribute.Text & Schema.Attribute.Required;
+    url: Schema.Attribute.Text & Schema.Attribute.Required;
     width: Schema.Attribute.Integer & Schema.Attribute.Required;
   };
 }
@@ -28,7 +28,7 @@ export interface BreedSource extends Struct.ComponentSchema {
     covers: Schema.Attribute.String & Schema.Attribute.Required;
     label: Schema.Attribute.String & Schema.Attribute.Required;
     licence: Schema.Attribute.String & Schema.Attribute.Required;
-    url: Schema.Attribute.String & Schema.Attribute.Required;
+    url: Schema.Attribute.Text & Schema.Attribute.Required;
   };
 }
 
@@ -102,7 +102,34 @@ export interface BreedTraits extends Struct.ComponentSchema {
         },
         number
       >;
+    quietness: Schema.Attribute.Integer &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetMinMax<
+        {
+          max: 5;
+          min: 1;
+        },
+        number
+      >;
     shedding: Schema.Attribute.Integer &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetMinMax<
+        {
+          max: 5;
+          min: 1;
+        },
+        number
+      >;
+    trainability: Schema.Attribute.Integer &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetMinMax<
+        {
+          max: 5;
+          min: 1;
+        },
+        number
+      >;
+    watchdog: Schema.Attribute.Integer &
       Schema.Attribute.Required &
       Schema.Attribute.SetMinMax<
         {
